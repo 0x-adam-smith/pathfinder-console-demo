@@ -1,8 +1,10 @@
 # Pathfinder console demo
 
-A demo of a founder's daily operating console. **Everything on the page is made up**: the company
-(Brambleworks), every person, company, figure and headline. The only real things are the public perp prices
-in the strip under the header and the TBPN video.
+A demo of a founder's daily operating console. **The company and everything about it is made up**:
+Brambleworks, every person, company and figure, and the headlines in the News section. The only real things are
+the public perp prices in the strip under the header, the OSINT watch section (public headlines, military flight
+counts from adsb.lol, Polymarket odds and one public X post: a snapshot from when the page was built, labelled
+as real with its sources and times) and the TBPN video.
 
 - `index.html` is the whole site: one file, no outside scripts or fonts, no analytics.
 - Nothing loads from YouTube until the TBPN panel is opened.
